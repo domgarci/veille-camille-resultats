@@ -1,0 +1,416 @@
+{
+  "_note": "Cibles de démarchage pour une alternance en géomatique dès le M1, master de CY Cergy (choix n° 1 de Camille), recalibrage du 15/12/2026. preuve : stage = stage de Camille ; alternance = apprentissage de géomatique déjà publié ; service_sig = équipe SIG attestée par une offre ; a_verifier = cible plausible, rien de vérifié. Liens « Rechercher » : simple recherche web, site officiel non vérifié. Aucune coordonnée personnelle.",
+  "date_recherche": "2026-12-15",
+  "categories": {
+    "etat": "Services de l'État (DRIEAT, DDT)",
+    "collectivites": "Intercommunalités et grandes villes (Ouest parisien, Val-d'Oise)",
+    "institut": "Institut Paris Region (agence d'urbanisme régionale)",
+    "syndicats": "Syndicats techniques et bureaux d'études"
+  },
+  "cibles": [
+    {
+      "categorie": "etat",
+      "nom": "DRIEAT Île-de-France",
+      "dep": "75",
+      "lieu": "Paris et unités départementales de petite couronne",
+      "preuve": "stage",
+      "constat": "Stage de deux mois de Camille. Demander pendant le stage si un service peut accueillir une apprentie de master en septembre 2027. Fiche de prospection n° 42.",
+      "liens": [
+        [
+          "Site officiel",
+          "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/"
+        ]
+      ]
+    },
+    {
+      "categorie": "etat",
+      "nom": "DDT du Val-d'Oise (DDT 95)",
+      "dep": "95",
+      "lieu": "Cergy",
+      "preuve": "service_sig",
+      "constat": "Offre « Chargé(e) d'études - Géomatique » publiée en 2026 (réf. 2026-2297063) : la DDT dispose d'une cellule de géomatique, à Cergy, ville du master.",
+      "liens": [
+        [
+          "Offre de géomatique 2026",
+          "https://recrutement.ecologie.gouv.fr/offres-demploi/2026-2297063"
+        ],
+        [
+          "Services de l'État du Val-d'Oise : apprentissage",
+          "https://www.val-doise.gouv.fr/actions-de-letat/emploi-travail-et-solidarites/travail-et-emploi/emploi-le-contrat-dapprentissage"
+        ]
+      ]
+    },
+    {
+      "categorie": "etat",
+      "nom": "DDT des Yvelines (DDT 78)",
+      "dep": "78",
+      "lieu": "Versailles",
+      "preuve": "a_verifier",
+      "constat": "Service de l'État de l'Ouest parisien (urbanisme, risques, données territoriales). Accueil d'apprentis en géomatique non vérifié.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=DDT%20Yvelines%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "etat",
+      "nom": "DDT de l'Essonne (DDT 91)",
+      "dep": "91",
+      "lieu": "Évry-Courcouronnes",
+      "preuve": "a_verifier",
+      "constat": "Service de l'État ; accueil d'apprentis en géomatique non vérifié.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=DDT%20Essonne%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "etat",
+      "nom": "DDT de Seine-et-Marne (DDT 77)",
+      "dep": "77",
+      "lieu": "Melun",
+      "preuve": "a_verifier",
+      "constat": "Service de l'État ; accueil d'apprentis en géomatique non vérifié.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=DDT%20Seine-et-Marne%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Département du Val-d'Oise",
+      "dep": "95",
+      "lieu": "Cergy",
+      "preuve": "alternance",
+      "constat": "Apprentissage de géomaticien publié en 2026 à la cellule SIG de la Direction des routes départementales, à Cergy (offre historique, pourvue ou expirée) ; poste de géomaticien publié la même année. Recrutement d'apprentis en SIG déjà observé.",
+      "liens": [
+        [
+          "Offre d'apprenti géomaticien (2026)",
+          "https://www.emploi-territorial.fr/offre/o095260331001242-appgeomatic-drd-apprenti-geomaticien"
+        ],
+        [
+          "Offre de géomaticien (2026)",
+          "https://www.emploi-territorial.fr/offre/o095260218000185-ata-107923-geomaticien"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Communauté d'agglomération de Cergy-Pontoise",
+      "dep": "95",
+      "lieu": "Cergy-Pontoise",
+      "preuve": "a_verifier",
+      "constat": "Agglomération de la ville du master. Page officielle des postes à pourvoir (surveillée par Firecrawl). Service SIG non vérifié.",
+      "liens": [
+        [
+          "Postes à pourvoir",
+          "https://www.cergypontoise.fr/les-postes-pourvoir"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Communauté urbaine Grand Paris Seine & Oise (GPS&O)",
+      "dep": "78",
+      "lieu": "Aubergenville et vallée de la Seine",
+      "preuve": "service_sig",
+      "constat": "Page officielle qui présente l'apprentissage ; un poste de chef de projet SIG a été publié en 2025 : équipe SIG existante.",
+      "liens": [
+        [
+          "Rejoindre GPS&O",
+          "https://gpseo.fr/la-communaute-urbaine/lorganisation-administrative/rejoindre-gpseo"
+        ],
+        [
+          "Offre de chef de projet SIG (2025)",
+          "https://www.emploi-territorial.fr/offre/o078250120001214-chef-projet-sig"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Département des Yvelines",
+      "dep": "78",
+      "lieu": "Versailles",
+      "preuve": "a_verifier",
+      "constat": "Portail officiel avec une rubrique stages et contrats d'apprentissage. Service SIG non vérifié.",
+      "liens": [
+        [
+          "Recrutement",
+          "https://recrutement.yvelines.fr/"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Métropole du Grand Paris",
+      "dep": "75",
+      "lieu": "Paris 13e",
+      "preuve": "alternance",
+      "constat": "Apprenti SIG annoncé pour la rentrée 2026 ; apprenti géomaticien 3D en 2021 (voir l'onglet Entreprises géomatique).",
+      "liens": [
+        [
+          "Site officiel",
+          "https://www.metropolegrandparis.fr/"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Communauté d'agglomération Saint Germain Boucles de Seine",
+      "dep": "78",
+      "lieu": "Ouest parisien",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Communaut%C3%A9%20d%27agglom%C3%A9ration%20Saint%20Germain%20Boucles%20de%20Seine%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Versailles Grand Parc",
+      "dep": "78",
+      "lieu": "Ouest parisien",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Versailles%20Grand%20Parc%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Établissement public territorial Paris Ouest La Défense",
+      "dep": "92",
+      "lieu": "Ouest parisien",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=%C3%89tablissement%20public%20territorial%20Paris%20Ouest%20La%20D%C3%A9fense%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Établissement public territorial Grand Paris Seine Ouest",
+      "dep": "92",
+      "lieu": "Ouest parisien",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=%C3%89tablissement%20public%20territorial%20Grand%20Paris%20Seine%20Ouest%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Communauté d'agglomération Val Parisis",
+      "dep": "95",
+      "lieu": "Val-d'Oise",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Communaut%C3%A9%20d%27agglom%C3%A9ration%20Val%20Parisis%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Communauté d'agglomération Roissy Pays de France",
+      "dep": "95",
+      "lieu": "Val-d'Oise",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Communaut%C3%A9%20d%27agglom%C3%A9ration%20Roissy%20Pays%20de%20France%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Ville de Cergy",
+      "dep": "95",
+      "lieu": "Val-d'Oise",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Ville%20de%20Cergy%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Ville d'Argenteuil",
+      "dep": "95",
+      "lieu": "Val-d'Oise",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Ville%20d%27Argenteuil%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Ville de Nanterre",
+      "dep": "92",
+      "lieu": "Ouest parisien",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Ville%20de%20Nanterre%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "collectivites",
+      "nom": "Ville de Versailles",
+      "dep": "78",
+      "lieu": "Ouest parisien",
+      "preuve": "a_verifier",
+      "constat": "Intercommunalité ou grande ville de la zone visée. Service SIG et accueil d'apprentis non vérifiés : chercher la page recrutement officielle avant tout envoi.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Ville%20de%20Versailles%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "institut",
+      "nom": "Institut Paris Region (et ARB Île-de-France)",
+      "dep": "75",
+      "lieu": "Paris 15e et Saint-Denis",
+      "preuve": "alternance",
+      "constat": "Agence d'urbanisme régionale. Apprentissages de géomaticien déjà publiés (renaturation, SIG au département Environnement urbain et rural). Page officielle des offres surveillée par Firecrawl.",
+      "liens": [
+        [
+          "Offres d'emploi et de stage",
+          "https://www.institutparisregion.fr/offres-demploi-et-de-stage/"
+        ]
+      ]
+    },
+    {
+      "categorie": "syndicats",
+      "nom": "SEDIF (Syndicat des eaux d'Île-de-France)",
+      "dep": "75",
+      "lieu": "Paris",
+      "preuve": "a_verifier",
+      "constat": "Page officielle d'accueil des stagiaires et des apprentis. Réseaux d'eau : usage courant du SIG. Apprentissage en géomatique non vérifié.",
+      "liens": [
+        [
+          "Stages et apprentissage",
+          "https://www.sedif.com/stagesapprentissagevoscandidatures"
+        ]
+      ]
+    },
+    {
+      "categorie": "syndicats",
+      "nom": "SIAAP (assainissement de l'agglomération parisienne)",
+      "dep": "75",
+      "lieu": "Paris",
+      "preuve": "a_verifier",
+      "constat": "Page officielle des offres. Réseaux d'assainissement : usage courant du SIG. Apprentissage en géomatique non vérifié.",
+      "liens": [
+        [
+          "Nous rejoindre",
+          "https://www.siaap.fr/nous-rejoindre/"
+        ]
+      ]
+    },
+    {
+      "categorie": "syndicats",
+      "nom": "SICTEUB (syndicat d'assainissement)",
+      "dep": "",
+      "lieu": "Localisation à vérifier",
+      "preuve": "alternance",
+      "constat": "Alternance de géomaticien annoncée par le syndicat sur les réseaux sociaux (date non vérifiée). Vérifier l'implantation et le site officiel.",
+      "liens": [
+        [
+          "Annonce (réseaux sociaux)",
+          "https://www.facebook.com/100071800715672/posts/devenez-g%C3%A9omaticienne-en-alternance-au-sicteub-rendez-vous-sur-notre-page-linked/994040292999319/"
+        ]
+      ]
+    },
+    {
+      "categorie": "syndicats",
+      "nom": "SIGEIF (énergie)",
+      "dep": "",
+      "lieu": "Île-de-France",
+      "preuve": "a_verifier",
+      "constat": "Syndicat technique francilien. Accueil d'apprentis en géomatique non vérifié. SIPPEREC figure déjà dans la liste de prospection (fiche 8).",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=SIGEIF%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "syndicats",
+      "nom": "Syctom (déchets)",
+      "dep": "",
+      "lieu": "Île-de-France",
+      "preuve": "a_verifier",
+      "constat": "Syndicat technique francilien. Accueil d'apprentis en géomatique non vérifié. SIPPEREC figure déjà dans la liste de prospection (fiche 8).",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=Syctom%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "syndicats",
+      "nom": "SIPPEREC (énergie et numérique)",
+      "dep": "",
+      "lieu": "Île-de-France",
+      "preuve": "a_verifier",
+      "constat": "Syndicat technique francilien. Accueil d'apprentis en géomatique non vérifié. SIPPEREC figure déjà dans la liste de prospection (fiche 8).",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=SIPPEREC%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    },
+    {
+      "categorie": "syndicats",
+      "nom": "IGN (Institut national de l'information géographique et forestière)",
+      "dep": "94",
+      "lieu": "Saint-Mandé",
+      "preuve": "a_verifier",
+      "constat": "Premier employeur public de la géomatique (voir l'onglet Entreprises géomatique). Accueil d'apprentis de master à vérifier.",
+      "liens": [
+        [
+          "Rechercher",
+          "https://www.google.com/search?q=IGN%20recrutement%20apprentissage%20SIG%20g%C3%A9omatique"
+        ]
+      ]
+    }
+  ]
+}
